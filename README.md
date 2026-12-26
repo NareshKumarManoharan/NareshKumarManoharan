@@ -22,4 +22,4 @@ I'm a software engineer at **Zoho** in Chennai. I work on the core of **Zoho CRM
 
 ### Say hello
 
-[LinkedIn](https://www.linkedin.com/in/naresh-kumar-k-m/) · [nareshkutty1835@gmail.com](mailto:nareshkutty1835@gmail.com)
+[Portfolio](https://naresh-manoharan.pages.dev) · [LinkedIn](https://www.linkedin.com/in/naresh-kumar-k-m/) · [nareshkutty1835@gmail.com](mailto:nareshkutty1835@gmail.com)
