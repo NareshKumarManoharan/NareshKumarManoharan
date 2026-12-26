@@ -1,16 +1,25 @@
-## Hi there 👋
+<img src="./header.png" alt="Naresh Manoharan, software engineer at Zoho" width="100%" />
 
-<!--
-**NareshKumarManoharan/NareshKumarManoharan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Hi, I'm Naresh 👋
 
-Here are some ideas to get you started:
+You know that little notification that pops up at work? Sorry. That's me.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a software engineer at **Zoho** in Chennai. I build **SalesSignals and notifications** for Zoho CRM, and [**Catalyst Signals**](https://docs.catalyst.zoho.com/en/signals/), an event bus that lets apps share news without depending on each other.
+
+### Things I've made
+
+| Project | What it does | Built with |
+| :-- | :-- | :-- |
+| [**BalancePoint**](https://balancepoint-vm0h.onrender.com/login) | A live app for tracking lending, loans and family finances | React, Node.js, MongoDB |
+| **Agent Rex** | Lets an AI agent use your real browser, and asks first | Node.js, MCP, Chrome MV3 |
+| **Storage Manager** | A native macOS app that finds what is eating your disk | Swift, SwiftUI |
+| [**Smart Veedu**](https://naresh-electronics.netlify.app/smart-veedu) | A smart room where the wall switch still wins (in progress) | ESP32, C++ |
+| [**Electronics projects**](https://naresh-electronics.netlify.app) | A line-following robot, a weather station, music sent on light | Arduino, Python |
+
+### What I work with
+
+**Backend** Java, Spring Boot, Node.js · **Events and data** Kafka, Redis, PostgreSQL, MongoDB · **Infra** Docker, Kubernetes, AWS
+
+### Say hello
+
+[LinkedIn](https://www.linkedin.com/in/naresh-kumar-k-m/) · [nareshkutty1835@gmail.com](mailto:nareshkutty1835@gmail.com)
