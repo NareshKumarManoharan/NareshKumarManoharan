@@ -4,7 +4,7 @@
 
 You know that little notification that pops up at work? Sorry. That's me.
 
-I'm a software engineer at **Zoho** in Chennai. I have worked on **SalesSignals and notifications** for Zoho CRM, and on [**Catalyst Signals**](https://docs.catalyst.zoho.com/en/signals/), an event bus that lets apps share news without depending on each other.
+I'm a software engineer at **Zoho** in Chennai. I work on the core of **Zoho CRM**. Before that I worked on its **SalesSignals and notifications**, and on [**Catalyst Signals**](https://docs.catalyst.zoho.com/en/signals/), an event bus that lets apps share news without depending on each other.
 
 ### Things I've made
 
